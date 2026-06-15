@@ -47,7 +47,7 @@ export default function ListingCard({ listing, compact = false }: ListingCardPro
           </div>
         </div>
         <a
-          href={listing.affiliateUrl || listing.url}
+          href={listing.affiliateUrl || listing.website}
           target="_blank"
           rel="noopener noreferrer"
           className="btn-primary flex-shrink-0 px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1"

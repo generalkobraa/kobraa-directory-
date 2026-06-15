@@ -52,7 +52,7 @@ export default async function CategoryPage({ params }: Props) {
           </div>
           <div>
             <h1 className="text-2xl md:text-3xl font-black text-white">{category.name}</h1>
-            <p className="text-gray-500 text-sm mt-0.5">{category.listingCount} listings</p>
+            <p className="text-gray-500 text-sm mt-0.5">{category.count} listings</p>
           </div>
         </div>
         <Link href="/submit" className="btn-primary px-5 py-2.5 rounded-xl text-sm font-bold whitespace-nowrap self-start md:self-auto">
@@ -62,19 +62,6 @@ export default async function CategoryPage({ params }: Props) {
 
       {/* Description */}
       <p className="text-gray-400 text-sm mb-4 max-w-2xl">{category.description}</p>
-
-      {/* Subcategory pills */}
-      <div className="flex flex-wrap gap-2 mb-8">
-        <button className="text-xs px-3 py-1.5 rounded-full bg-[#f5c518] text-black font-semibold">All</button>
-        {category.subcategories.map((sub) => (
-          <button
-            key={sub}
-            className="text-xs px-3 py-1.5 rounded-full bg-[#111] border border-[#222] text-gray-400 hover:text-white hover:border-[#f5c518] transition-all"
-          >
-            {sub}
-          </button>
-        ))}
-      </div>
 
       {/* Ad */}
       <AdBanner format="horizontal" className="mb-8" />
