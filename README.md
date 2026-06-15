@@ -73,4 +73,3 @@ src/
 ---
 
 Built with 🐍 by KOBRAA Directory
-# kobraa-directory-
